@@ -74,6 +74,8 @@ group :development do
   gem "letter_opener", "~> 1.10"
   gem "rswag-api", "~> 2.17"
   gem "rswag-ui", "~> 2.17"
+  gem "binding_of_caller", "~> 2.0"
+  gem "better_errors", "~> 2.10"
 end
 
 group :test do
@@ -100,3 +102,5 @@ gem "rack-attack", "~> 6.8"
 gem "rack-timeout", "~> 0.7.0"
 gem "acts_as_paranoid", "~> 0.11.0"
 gem "active_storage_validations", "~> 3.0"
+
+gem "counter_culture", "~> 3.14"

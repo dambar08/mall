@@ -1,11 +1,11 @@
 name: "mall"
 
 services:
-  selenium:
-    image: selenium/standalone-chromium
-    restart: unless-stopped
-    networks:
-      - mall
+  # selenium:
+  #   image: selenium/standalone-chromium
+  #   restart: unless-stopped
+  #   networks:
+  #     - mall
 
   memcached:
     image: memcached:1.6-alpine
@@ -25,13 +25,13 @@ services:
       - "127.0.0.1:6379:6379"
     volumes:
       - redis-data:/data
-  nginx:
-    image: nginx:1.22
-    container_name: nginx
-    volumes:
-      - /data/nginx/conf:/etc/nginx
-      - /data/nginx/html:/usr/share/nginx/html
-      - /data/nginx/logs:/var/log/nginx
+  # nginx:
+  #   image: nginx:1.22
+  #   container_name: nginx
+  #   volumes:
+  #     - /data/nginx/conf:/etc/nginx
+  #     - /data/nginx/html:/usr/share/nginx/html
+  #     - /data/nginx/logs:/var/log/nginx
 
   postgres:
     image: postgres:16.1

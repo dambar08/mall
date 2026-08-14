@@ -24,11 +24,11 @@ services:
       - redis
       - postgres
 
-  selenium:
-    image: selenium/standalone-chromium
-    restart: unless-stopped
-    networks:
-      - mall
+  # selenium:
+  #   image: selenium/standalone-chromium
+  #   restart: unless-stopped
+  #   networks:
+  #     - mall
 
   memcached:
     image: memcached:1.6-alpine

@@ -1,0 +1,2 @@
+class OrderSetting < ApplicationRecord
+end

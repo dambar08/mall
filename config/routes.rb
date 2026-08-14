@@ -1,6 +1,25 @@
 require "sidekiq/web"
 
 Rails.application.routes.draw do
+  namespace :api, default: { format: :json } do
+    namespace :v1 do
+      resources :flash_promotions do
+        member do
+          patch :status
+        end
+      end
+      resources :brands do
+        collection do
+          delete :batch
+        end
+
+        member do
+          patch :status
+          patch :factory_status
+        end
+      end
+    end
+  end
   devise_for :users
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
