@@ -101,6 +101,6 @@ gem "rack-cors", "~> 3.0"
 gem "rack-attack", "~> 6.8"
 gem "rack-timeout", "~> 0.7.0"
 gem "acts_as_paranoid", "~> 0.11.0"
-gem "active_storage_validations", "~> 3.0"
+gem "active_storage_validations", "~> 4.0"
 
 gem "counter_culture", "~> 3.14"
